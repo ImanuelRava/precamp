@@ -1,0 +1,6 @@
+{
+  "name": "SEAMO X Pre Camp Worksheets",
+  "description": "Online diagnostic worksheet platform for SEAMO X Pre Camp covering Papers A through F (Grades 1–12) with email-assigned personalized worksheets and instant weak-area reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
